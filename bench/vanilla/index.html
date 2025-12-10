@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h1 id="out"></h1>
+  <button id="btn">Increment</button>
+
+  <script type="module">
+    import { signal, bindText } from "../../src/core/index.js";
+
+    const count = signal(0);
+    bindText("#out", count);
+
+    document.querySelector("#btn").onclick = () => count.value++;
+  </script>
+</body>
+</html>

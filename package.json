@@ -1,0 +1,15 @@
+{
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./core": "./dist/core/index.js",
+    "./router": "./dist/router/index.js",
+    "./ui": "./dist/ui/index.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  }
+}
